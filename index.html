@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Page Application Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">SPA Demo</div>
+            <div style="display: flex; align-items: center; gap: 2rem;">
+                <ul class="nav-links">
+                    <li><button class="nav-link active" data-page="home">Home</button></li>
+                    <li><button class="nav-link" data-page="about">About</button></li>
+                    <li><button class="nav-link" data-page="contact">Contact</button></li>
+                </ul>
+                <div class="notification-badge">
+                    <span>🔔</span>
+                    <span class="badge-count" id="notificationCount">3</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Container -->
+    <div class="page-container">
+        <!-- Home Page -->
+        <div class="page active" id="home">
+            <div class="hero-banner">
+                <h1>Welcome, <span id="username">Guest User</span>! 👋</h1>
+                <p>Experience seamless navigation with our Single Page Application</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>No page reloads, instant navigation between sections</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Modern Design</h3>
+                    <p>Beautiful and responsive interface that works everywhere</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>State Management</h3>
+                    <p>Persistent data across pages for seamless experience</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">💡</div>
+                <div>
+                    <h4>Quick Tip</h4>
+                    <p>Navigate to different pages using the menu above. Notice how the page changes instantly without
+                        any loading!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div class="page" id="about">
+            <div class="about-container">
+                <div class="about-header">
+                    <h1>About Our SPA</h1>
+                </div>
+
+                <div class="content-card">
+                    <h2>What is a Single Page Application?</h2>
+                    <p>A Single Page Application (SPA) is a web application that dynamically rewrites the current page
+                        rather than loading entire new pages from the server. This results in a more fluid user
+                        experience similar to a desktop application.</p>
+                    <p>Our SPA demonstrates key features like client-side routing, state management, and smooth
+                        transitions between views.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h3>✨ Key Features</h3>
+                        <ul>
+                            <li>No full page reloads</li>
+                            <li>Instant navigation</li>
+                            <li>State persistence</li>
+                            <li>Smooth transitions</li>
+                        </ul>
+                    </div>
+                    <div class="info-item">
+                        <h3>🛠️ Technologies</h3>
+                        <ul>
+                            <li>Pure JavaScript</li>
+                            <li>DOM manipulation</li>
+                            <li>CSS animations</li>
+                            <li>Responsive design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div class="page" id="contact">
+            <h1 style="margin-bottom: 2rem;">Contact Us</h1>
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <h2>Send us a message</h2>
+                    <div class="success-message" id="successMessage">
+                        <p>Message sent successfully!</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactName">Name</label>
+                        <input type="text" id="contactName" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" placeholder="Your message..."></textarea>
+                    </div>
+                    <button class="submit-btn" id="sendMessageBtn">Send Message</button>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>We'd love to hear from you. Here's how you can reach us.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div>
+                            <p style="margin: 0; font-weight: 600;">Email</p>
+                            <p style="margin: 0; opacity: 0.9;">contact@spa-demo.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div>
+                            <p style="margin: 0; font-weight: 600;">Phone</p>
+                            <p style="margin: 0; opacity: 0.9;">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <p style="margin: 0; font-weight: 600;">Address</p>
+                            <p style="margin: 0; opacity: 0.9;">123 SPA Street, Web City</p>
+                        </div>
+                    </div>
+
+                    <div class="user-info-box">
+                        <h4>Current User Info</h4>
+                        <p>Logged in as: <strong><span id="contactUsername">Guest User</span></strong></p>
+                        <p>Notifications: <strong><span id="contactNotifications">3</span></strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
